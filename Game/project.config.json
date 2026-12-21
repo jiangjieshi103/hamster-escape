@@ -1,0 +1,16 @@
+{
+  "description": "仓鼠大撤离 · 单机搜集与躲藏",
+  "projectname": "HamsterEscape",
+  "compileType": "game",
+  "miniprogramRoot": "./",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "minified": true,
+    "urlCheck": true
+  },
+  "packOptions": {
+    "ignore": []
+  },
+  "condition": {}
+}
